@@ -68,8 +68,8 @@ jobs:
           git add Casks/whiteboard.rb
           git commit -m "brew: update Whiteboard to $RELEASE_VERSION"
           git push --force-with-lease origin "HEAD:refs/heads/$branch"
-          cat > "$RUNNER_TEMP/cask-update.md" <<EOF
-          Updates Whiteboard to $RELEASE_VERSION using the official release metadata and separate Apple Silicon and Intel checksums.
+          cat > "$RUNNER_TEMP/cask-update.md" <<'EOF'
+          Updates Whiteboard to the version in this pull request using the official release metadata and separate Apple Silicon and Intel checksums.
 
           The app release pipeline verified Developer ID signing, Apple notarization and Gatekeeper acceptance before publishing these archives. This updater checks the expected publisher, version and exact GitHub archive URLs.
 
