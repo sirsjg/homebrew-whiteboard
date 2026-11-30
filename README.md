@@ -2,11 +2,9 @@
 
 A personal Homebrew tap for [Whiteboard](https://github.com/sirsjg/whiteboard), a local Mac whiteboard with live iPad and iPhone sync.
 
-**Prepared; waiting for the first signed and Apple-notarized release.** No cask is published yet. The old v0.1.0 installers have been withdrawn. Homebrew does not bypass macOS Gatekeeper.
+Installs the Developer ID-signed and Apple-notarized Mac app. The old v0.1.0 installers have been withdrawn.
 
-## Install when available
-
-Once the first cask update is merged:
+## Install
 
 ```sh
 brew install --cask sirsjg/whiteboard/whiteboard
@@ -39,6 +37,6 @@ The [cask workflow](.github/workflows/update.yml) checks for stable Whiteboard r
 
 The updater validates the expected Developer Team ID, version, archive URLs and per-architecture checksums, then opens a pull request. **Only `sirsjg` may update `main`**, so updates require the owner's merge. No cross-repository token or Apple credentials are stored in this tap. Its workflow token can push the update branch and open a PR, but cannot update `main`.
 
-To check for a release now, run **Actions → Homebrew cask → Run workflow**, or run `npm run update` locally with Node.js 22. Run `npm test` to check the updater. The first successful update creates `Casks/whiteboard.rb`; there is deliberately no placeholder installer.
+To check for a release now, run **Actions → Homebrew cask → Run workflow**, or run `npm run update` locally with Node.js 22. Run `npm test` to check the updater. The generated installer definition is in `Casks/whiteboard.rb`.
 
 MIT licensed; see [LICENSE](LICENSE).
