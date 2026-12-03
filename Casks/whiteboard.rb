@@ -1,9 +1,9 @@
 cask "whiteboard" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "0.1.4"
-  sha256 arm:   "2d64fb0d9fa1b7561d5b85957304a68acfaa375ab1c42fb31a3a35cc47c98f06",
-         intel: "0e69f25d52e6c14dea69be71f5af85e56ad85511ce51364bb576b57045ee986a"
+  version "0.1.5"
+  sha256 arm:   "b8986e163e8f62b250bbc8cbd0e574a7f984ef0f613a54781b185af9280e5208",
+         intel: "5df7773e713b06a46dd2d20f0de49e3345b3c280d00bf9ffe47c1ff5884cd281"
 
   url "https://github.com/sirsjg/whiteboard/releases/download/v#{version}/Whiteboard-#{version}-macos-#{arch}.zip"
   name "Whiteboard"
